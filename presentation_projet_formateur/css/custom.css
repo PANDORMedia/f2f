@@ -1,0 +1,197 @@
+/* Base styles */
+.reveal {
+    font-size: 20px;
+}
+
+.reveal h1 {
+    font-size: 1.8em;
+    margin-bottom: 0.3em;
+}
+
+.reveal h2 {
+    font-size: 1.4em;
+    margin-bottom: 0.4em;
+}
+
+.reveal h3 {
+    font-size: 1.1em;
+}
+
+.reveal h4 {
+    font-size: 0.95em;
+    margin-bottom: 0.3em;
+}
+
+.reveal p {
+    font-size: 0.85em;
+    margin: 0.3em 0;
+}
+
+.reveal ul, .reveal ol {
+    font-size: 0.8em;
+    margin: 0.3em 0;
+}
+
+.reveal li {
+    margin: 0.15em 0;
+}
+
+/* Badges */
+.badge {
+    display: inline-block;
+    padding: 0.2em 0.6em;
+    background: rgba(99, 102, 241, 0.8);
+    border-radius: 4px;
+    font-size: 0.7em;
+    margin: 0.2em;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge.secondary {
+    background: rgba(236, 72, 153, 0.8);
+}
+
+.badge.small {
+    font-size: 0.6em;
+    padding: 0.15em 0.4em;
+}
+
+/* Cards */
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 8px;
+    padding: 0.8em;
+    margin: 0.3em;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: left;
+}
+
+.card.compact {
+    padding: 0.5em;
+}
+
+.card h4 {
+    color: #a5b4fc;
+    margin-top: 0;
+}
+
+.card ul {
+    padding-left: 1.2em;
+    margin: 0.2em 0;
+}
+
+/* Grids */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8em;
+    margin: 0.5em 0;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0.6em;
+    margin: 0.5em 0;
+}
+
+.competency-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.5em;
+    margin: 0.5em 0;
+}
+
+/* Stack diagram */
+.stack-diagram {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4em;
+    margin: 0.5em auto;
+    max-width: 80%;
+}
+
+.stack-layer {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.5em;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+}
+
+.stack-layer p {
+    margin: 0.2em 0 0 0;
+}
+
+.stack-note {
+    display: block;
+    margin-top: 0.8em;
+    font-size: 0.65em;
+    opacity: 0.7;
+    font-style: italic;
+    text-align: center;
+}
+
+/* Tables */
+.compact-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.75em;
+    margin: 0.5em 0;
+}
+
+.compact-table th,
+.compact-table td {
+    padding: 0.4em 0.6em;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: left;
+}
+
+.compact-table th {
+    background: rgba(99, 102, 241, 0.3);
+}
+
+.compact-table tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* Timeline */
+.timeline {
+    display: flex;
+    justify-content: space-between;
+    margin: 1em 0;
+    padding: 0.5em;
+}
+
+.timeline-item {
+    text-align: center;
+    flex: 1;
+    position: relative;
+}
+
+.timeline-item::after {
+    content: '→';
+    position: absolute;
+    right: -0.5em;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.5;
+}
+
+.timeline-item:last-child::after {
+    display: none;
+}
+
+.timeline-item p {
+    font-size: 0.7em;
+    margin-top: 0.3em;
+}
+
+/* Subtitle */
+.subtitle {
+    font-size: 0.7em !important;
+    opacity: 0.8;
+    margin-top: 1em !important;
+}

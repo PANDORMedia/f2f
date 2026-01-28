@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets IoT - Guide Formateur</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/theme/black.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            <!-- Titre -->
+            <section data-background-color="#1a1a2e">
+                <span class="badge">Guide Formateur</span>
+                <span class="badge secondary">RNCP 36146</span>
+                <h1>Projets IoT</h1>
+                <h3>Flipper & Robotique</h3>
+                <p class="subtitle">Web3 - HETIC 2026</p>
+            </section>
+
+            <!-- Vue d'ensemble -->
+            <section data-background-color="#16213e">
+                <h2>Vue d'ensemble</h2>
+                <div class="grid-2">
+                    <div class="card">
+                        <h4>Projet Flipper</h4>
+                        <p>Flipper virtuel avec contrôleurs physiques IoT</p>
+                        <ul>
+                            <li>Three.js / WebGL</li>
+                            <li>WebSockets temps réel</li>
+                            <li>ESP32 + Arduino</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4>Projet Robotique</h4>
+                        <p>Robot d'assistance autonome pour l'accessibilité</p>
+                        <ul>
+                            <li>ROS / SLAM</li>
+                            <li>Navigation autonome</li>
+                            <li>Dashboard web</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Alignement RNCP -->
+            <section data-background-color="#1a1a2e">
+                <h2>Alignement RNCP 36146</h2>
+                <div class="competency-grid">
+                    <div class="card compact">
+                        <h4>Bloc 1</h4>
+                        <p>Conception interface utilisateur</p>
+                        <span class="badge small">Flipper UI</span>
+                    </div>
+                    <div class="card compact">
+                        <h4>Bloc 2</h4>
+                        <p>Développement web dynamique</p>
+                        <span class="badge small">Three.js / ROS Web</span>
+                    </div>
+                    <div class="card compact">
+                        <h4>Bloc 3</h4>
+                        <p>Gestion de projet agile</p>
+                        <span class="badge small">Sprints / Livrables</span>
+                    </div>
+                    <div class="card compact">
+                        <h4>Bloc 4</h4>
+                        <p>Stratégie de communication</p>
+                        <span class="badge small">Soutenance / Démo</span>
+                    </div>
+                    <div class="card compact">
+                        <h4>Bloc 5</h4>
+                        <p>Architecture logicielle</p>
+                        <span class="badge small">IoT / Backend</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PROJET FLIPPER - Section -->
+            <section data-background-color="#0f3460">
+                <h1>Projet Flipper</h1>
+                <p>Flipper virtuel avec contrôleurs physiques</p>
+            </section>
+
+            <!-- Flipper - Concept -->
+            <section data-background-color="#16213e">
+                <h2>Concept Flipper</h2>
+                <div class="grid-3">
+                    <div class="card">
+                        <h4>Playfield</h4>
+                        <p>Vue 3D du plateau</p>
+                        <ul>
+                            <li>Three.js / WebGL</li>
+                            <li>Cannon.js (physique)</li>
+                            <li>Temps réel</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4>Backglass</h4>
+                        <p>Écran arrière décoratif</p>
+                        <ul>
+                            <li>Animations</li>
+                            <li>Effets visuels</li>
+                            <li>Score live</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4>DMD</h4>
+                        <p>Dot Matrix Display</p>
+                        <ul>
+                            <li>Score principal</li>
+                            <li>Messages système</li>
+                            <li>Animations rétro</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Flipper - Architecture IoT -->
+            <section data-background-color="#1a1a2e">
+                <h2>Architecture IoT Flipper</h2>
+                <div class="stack-diagram">
+                    <div class="stack-layer">
+                        <span class="badge">Frontend</span>
+                        <p>3 Apps Web (Playfield, Backglass, DMD)</p>
+                    </div>
+                    <div class="stack-layer">
+                        <span class="badge secondary">Communication</span>
+                        <p>MQTT (Mosquitto) + WebSocket</p>
+                    </div>
+                    <div class="stack-layer">
+                        <span class="badge">Hardware</span>
+                        <p>ESP32 / Arduino - Boutons & Solénoïdes</p>
+                    </div>
+                </div>
+                <p class="stack-note">Lien cours IoT : C1 (Électronique), C2 (Embarqué), C3 (Protocoles MQTT)</p>
+            </section>
+
+            <!-- Flipper - Contrôleurs physiques -->
+            <section data-background-color="#16213e">
+                <h2>Contrôleurs Physiques</h2>
+                <div class="grid-2">
+                    <div class="card">
+                        <h4>Entrées (Boutons)</h4>
+                        <ul>
+                            <li>Flippers gauche/droite</li>
+                            <li>Lanceur (plunger)</li>
+                            <li>Tilt / Nudge</li>
+                            <li>Boutons Start/Select</li>
+                        </ul>
+                        <span class="badge small">ESP32 GPIO</span>
+                    </div>
+                    <div class="card">
+                        <h4>Sorties (Feedback)</h4>
+                        <ul>
+                            <li>Solénoïdes (vibrations)</li>
+                            <li>LEDs RGB</li>
+                            <li>Haut-parleur</li>
+                        </ul>
+                        <span class="badge small">PWM / Relais</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Flipper - Livrables -->
+            <section data-background-color="#1a1a2e">
+                <h2>Livrables Flipper</h2>
+                <table class="compact-table">
+                    <tr>
+                        <th>Livrable</th>
+                        <th>Critères</th>
+                        <th>Points</th>
+                    </tr>
+                    <tr>
+                        <td>App Playfield</td>
+                        <td>3D fonctionnel, physique réaliste</td>
+                        <td>30%</td>
+                    </tr>
+                    <tr>
+                        <td>Apps Backglass/DMD</td>
+                        <td>Sync WebSocket, animations</td>
+                        <td>20%</td>
+                    </tr>
+                    <tr>
+                        <td>Contrôleur IoT</td>
+                        <td>Inputs/outputs fonctionnels</td>
+                        <td>25%</td>
+                    </tr>
+                    <tr>
+                        <td>Documentation</td>
+                        <td>Schémas, code commenté</td>
+                        <td>15%</td>
+                    </tr>
+                    <tr>
+                        <td>Soutenance</td>
+                        <td>Démo live, réponses jury</td>
+                        <td>10%</td>
+                    </tr>
+                </table>
+            </section>
+
+            <!-- PROJET ROBOTIQUE - Section -->
+            <section data-background-color="#2d4059">
+                <h1>Projet Robotique</h1>
+                <p>Robot d'assistance autonome</p>
+            </section>
+
+            <!-- Robotique - Concept -->
+            <section data-background-color="#16213e">
+                <h2>Robot d'Accessibilité</h2>
+                <div class="card">
+                    <h4>Mission</h4>
+                    <p>Robot autonome pour aider les personnes à mobilité réduite dans les espaces publics</p>
+                </div>
+                <div class="grid-3">
+                    <div class="card compact">
+                        <h4>Navigation</h4>
+                        <p>SLAM / LiDAR</p>
+                    </div>
+                    <div class="card compact">
+                        <h4>Interaction</h4>
+                        <p>Voice + Touch</p>
+                    </div>
+                    <div class="card compact">
+                        <h4>Dashboard</h4>
+                        <p>Web temps réel</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Robotique - Stack technique -->
+            <section data-background-color="#1a1a2e">
+                <h2>Stack Technique Robot</h2>
+                <div class="stack-diagram">
+                    <div class="stack-layer">
+                        <span class="badge">Dashboard</span>
+                        <p>React / Vue.js - Visualisation temps réel</p>
+                    </div>
+                    <div class="stack-layer">
+                        <span class="badge secondary">Middleware</span>
+                        <p>ROS Bridge + MQTT + WebSocket</p>
+                    </div>
+                    <div class="stack-layer">
+                        <span class="badge">Robot</span>
+                        <p>ROS 2 - Navigation, Perception, Manipulation</p>
+                    </div>
+                    <div class="stack-layer">
+                        <span class="badge secondary">Capteurs</span>
+                        <p>LiDAR, Caméra RGB-D, IMU, Encodeurs</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Robotique - Modules ROS -->
+            <section data-background-color="#16213e">
+                <h2>Modules ROS</h2>
+                <div class="grid-2">
+                    <div class="card">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li>SLAM (cartographie)</li>
+                            <li>AMCL (localisation)</li>
+                            <li>Nav2 (planification)</li>
+                            <li>Évitement obstacles</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4>Perception</h4>
+                        <ul>
+                            <li>Détection personnes</li>
+                            <li>Reconnaissance objets</li>
+                            <li>Suivi de cible</li>
+                            <li>Estimation pose</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="stack-note">Lien cours IoT : C3 (Protocoles MQTT/ROS), C4 (Backend/Cloud)</p>
+            </section>
+
+            <!-- Robotique - Livrables -->
+            <section data-background-color="#1a1a2e">
+                <h2>Livrables Robotique</h2>
+                <table class="compact-table">
+                    <tr>
+                        <th>Livrable</th>
+                        <th>Critères</th>
+                        <th>Points</th>
+                    </tr>
+                    <tr>
+                        <td>Navigation autonome</td>
+                        <td>SLAM fonctionnel, évitement</td>
+                        <td>30%</td>
+                    </tr>
+                    <tr>
+                        <td>Dashboard web</td>
+                        <td>Carte live, contrôles, logs</td>
+                        <td>25%</td>
+                    </tr>
+                    <tr>
+                        <td>Interface utilisateur</td>
+                        <td>Accessibilité, UX adaptée</td>
+                        <td>20%</td>
+                    </tr>
+                    <tr>
+                        <td>Documentation</td>
+                        <td>Architecture, API, manuel</td>
+                        <td>15%</td>
+                    </tr>
+                    <tr>
+                        <td>Soutenance</td>
+                        <td>Démo, scénario d'usage</td>
+                        <td>10%</td>
+                    </tr>
+                </table>
+            </section>
+
+            <!-- Planning -->
+            <section data-background-color="#0f3460">
+                <h2>Planning Projets</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="badge small">S1-S2</span>
+                        <p>Specs & Architecture</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="badge small">S3-S6</span>
+                        <p>Développement Sprint 1-2</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="badge small">S7-S8</span>
+                        <p>Intégration & Tests</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="badge small">S9-S10</span>
+                        <p>Finitions & Démo</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Points d'attention formateur -->
+            <section data-background-color="#1a1a2e">
+                <h2>Points d'Attention</h2>
+                <div class="grid-2">
+                    <div class="card">
+                        <h4>Flipper</h4>
+                        <ul>
+                            <li>Physique Three.js complexe</li>
+                            <li>Latence WebSocket critique</li>
+                            <li>Câblage électronique</li>
+                            <li>Prévoir breadboards</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4>Robotique</h4>
+                        <ul>
+                            <li>Installation ROS simplifiée avec Docker</li>
+                            <li>Simulation Gazebo (GPU recommandé)</li>
+                            <li>Accès robots physiques limité</li>
+                            <li>Beaucoup de packages prêts à l'emploi</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lien avec cours IoT -->
+            <section data-background-color="#16213e">
+                <h2>Lien avec Cours IoT</h2>
+                <table class="compact-table">
+                    <tr>
+                        <th>Compétence IoT</th>
+                        <th>Application Flipper</th>
+                        <th>Application Robot</th>
+                    </tr>
+                    <tr>
+                        <td>C1 - Électronique</td>
+                        <td>Boutons, solénoïdes</td>
+                        <td>Capteurs, moteurs</td>
+                    </tr>
+                    <tr>
+                        <td>C2 - Embarqué</td>
+                        <td>ESP32 firmware</td>
+                        <td>Nodes ROS embarqués</td>
+                    </tr>
+                    <tr>
+                        <td>C3 - Protocoles</td>
+                        <td>MQTT, WebSocket, Serial</td>
+                        <td>MQTT, ROS Topics</td>
+                    </tr>
+                    <tr>
+                        <td>C4 - Backend</td>
+                        <td>Serveur WS Node</td>
+                        <td>ROS Bridge, API</td>
+                    </tr>
+                    <tr>
+                        <td>C5 - Sécurité</td>
+                        <td>Auth WebSocket</td>
+                        <td>Sécurité ROS2</td>
+                    </tr>
+                </table>
+            </section>
+
+            <!-- Ressources formateur -->
+            <section data-background-color="#1a1a2e">
+                <h2>Ressources Formateur</h2>
+                <div class="grid-2">
+                    <div class="card">
+                        <h4>Flipper</h4>
+                        <ul>
+                            <li>Visual Pinball (référence)</li>
+                            <li>Three.js Journey</li>
+                            <li>Cannon.js docs</li>
+                            <li>ESP32 Pinout</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4>Robotique</h4>
+                        <ul>
+                            <li>ROS 2 Humble docs</li>
+                            <li>Nav2 tutorials</li>
+                            <li>Gazebo simulation</li>
+                            <li>TurtleBot3</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            slideNumber: true,
+            transition: 'slide'
+        });
+    </script>
+</body>
+</html>

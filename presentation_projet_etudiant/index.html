@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets IoT - Web3 2026</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/theme/black.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            <!-- Titre -->
+            <section data-background-color="#1a1a2e">
+                <span class="badge">Web3 - HETIC 2026</span>
+                <h1>Projets IoT</h1>
+                <h3>Flipper & Robotique</h3>
+                <p class="subtitle">Choisissez votre aventure</p>
+            </section>
+
+            <!-- Choix du projet -->
+            <section data-background-color="#16213e">
+                <h2>2 Projets au Choix</h2>
+                <div class="grid-2">
+                    <div class="card highlight">
+                        <h4>Projet Flipper</h4>
+                        <p>Créez un flipper virtuel avec des contrôleurs physiques</p>
+                        <ul>
+                            <li>3D temps réel</li>
+                            <li>Physique réaliste</li>
+                            <li>Hardware DIY</li>
+                        </ul>
+                        <span class="badge small">Web + IoT</span>
+                    </div>
+                    <div class="card highlight">
+                        <h4>Projet Robotique</h4>
+                        <p>Développez un robot d'assistance autonome</p>
+                        <ul>
+                            <li>Navigation autonome</li>
+                            <li>IA & Perception</li>
+                            <li>Dashboard web</li>
+                        </ul>
+                        <span class="badge small">ROS + Web</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PROJET FLIPPER -->
+            <section data-background-color="#0f3460">
+                <h1>Projet Flipper</h1>
+                <p>Flipper virtuel avec contrôleurs physiques</p>
+            </section>
+
+            <!-- Flipper - Le concept -->
+            <section data-background-color="#16213e">
+                <h2>Le Concept</h2>
+                <p>3 applications web synchronisées + contrôleurs IoT</p>
+                <div class="grid-3">
+                    <div class="card">
+                        <h4>Playfield</h4>
+                        <p>Le plateau de jeu en 3D</p>
+                        <ul>
+                            <li>Vue du dessus</li>
+                            <li>Billes, bumpers</li>
+                            <li>Physique réaliste</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4>Backglass</h4>
+                        <p>Écran arrière décoratif</p>
+                        <ul>
+                            <li>Animations</li>
+                            <li>Thème visuel</li>
+                            <li>Score live</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4>DMD</h4>
+                        <p>Dot Matrix Display</p>
+                        <ul>
+                            <li>Score principal</li>
+                            <li>Messages</li>
+                            <li>Style rétro</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Flipper - Stack technique -->
+            <section data-background-color="#1a1a2e">
+                <h2>Stack Technique</h2>
+                <div class="stack-diagram">
+                    <div class="stack-layer">
+                        <span class="badge">Frontend</span>
+                        <p>Three.js + Cannon.js (physique)</p>
+                    </div>
+                    <div class="stack-layer">
+                        <span class="badge secondary">Communication</span>
+                        <p>WebSocket + MQTT (Mosquitto)</p>
+                    </div>
+                    <div class="stack-layer">
+                        <span class="badge">Hardware</span>
+                        <p>ESP32 / Arduino</p>
+                    </div>
+                </div>
+                <p class="stack-note">Compétences IoT : Électronique, Embarqué, Protocoles MQTT</p>
+            </section>
+
+            <!-- Flipper - Hardware -->
+            <section data-background-color="#16213e">
+                <h2>Contrôleurs DIY</h2>
+                <div class="grid-2">
+                    <div class="card">
+                        <h4>Entrées</h4>
+                        <ul>
+                            <li>Boutons flippers (gauche/droite)</li>
+                            <li>Lanceur (plunger)</li>
+                            <li>Bouton tilt/nudge</li>
+                            <li>Start / Select</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4>Sorties (bonus)</h4>
+                        <ul>
+                            <li>Solénoïdes (vibrations)</li>
+                            <li>LEDs RGB</li>
+                            <li>Son</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="stack-note">Matériel fourni : ESP32, breadboard, composants</p>
+            </section>
+
+            <!-- Flipper - Livrables -->
+            <section data-background-color="#1a1a2e">
+                <h2>Livrables Attendus</h2>
+                <div class="deliverables">
+                    <div class="card compact">
+                        <span class="badge small">30%</span>
+                        <h4>App Playfield</h4>
+                        <p>Jeu 3D fonctionnel avec physique</p>
+                    </div>
+                    <div class="card compact">
+                        <span class="badge small">20%</span>
+                        <h4>Backglass + DMD</h4>
+                        <p>Sync WebSocket, animations</p>
+                    </div>
+                    <div class="card compact">
+                        <span class="badge small">25%</span>
+                        <h4>Contrôleur IoT</h4>
+                        <p>Inputs fonctionnels</p>
+                    </div>
+                    <div class="card compact">
+                        <span class="badge small">15%</span>
+                        <h4>Documentation</h4>
+                        <p>Schémas, README</p>
+                    </div>
+                    <div class="card compact">
+                        <span class="badge small">10%</span>
+                        <h4>Soutenance</h4>
+                        <p>Démo live</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PROJET ROBOTIQUE -->
+            <section data-background-color="#2d4059">
+                <h1>Projet Robotique</h1>
+                <p>Robot d'assistance autonome</p>
+            </section>
+
+            <!-- Robotique - Mission -->
+            <section data-background-color="#16213e">
+                <h2>La Mission</h2>
+                <div class="card highlight center">
+                    <h3>Robot d'Accessibilité</h3>
+                    <p>Concevoir un robot autonome pour aider les personnes à mobilité réduite dans les espaces publics</p>
+                </div>
+                <div class="grid-3">
+                    <div class="card compact">
+                        <h4>Guider</h4>
+                        <p>Navigation vers un lieu</p>
+                    </div>
+                    <div class="card compact">
+                        <h4>Assister</h4>
+                        <p>Porter des objets</p>
+                    </div>
+                    <div class="card compact">
+                        <h4>Informer</h4>
+                        <p>Interface accessible</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Robotique - Stack -->
+            <section data-background-color="#1a1a2e">
+                <h2>Stack Technique</h2>
+                <div class="stack-diagram">
+                    <div class="stack-layer">
+                        <span class="badge">Dashboard Web</span>
+                        <p>React / Vue.js - Visualisation temps réel</p>
+                    </div>
+                    <div class="stack-layer">
+                        <span class="badge secondary">Communication</span>
+                        <p>ROS Bridge + MQTT + WebSocket</p>
+                    </div>
+                    <div class="stack-layer">
+                        <span class="badge">Robot</span>
+                        <p>ROS 2 - Navigation & Perception</p>
+                    </div>
+                    <div class="stack-layer">
+                        <span class="badge secondary">Capteurs</span>
+                        <p>LiDAR, Caméra, IMU</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Robotique - Fonctionnalités -->
+            <section data-background-color="#16213e">
+                <h2>Fonctionnalités Clés</h2>
+                <div class="grid-2">
+                    <div class="card">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li>Cartographie automatique (SLAM)</li>
+                            <li>Localisation précise</li>
+                            <li>Planification de trajet</li>
+                            <li>Évitement d'obstacles</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4>Dashboard</h4>
+                        <ul>
+                            <li>Carte en temps réel</li>
+                            <li>Contrôle à distance</li>
+                            <li>Logs et diagnostics</li>
+                            <li>Interface accessible</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Robotique - Livrables -->
+            <section data-background-color="#1a1a2e">
+                <h2>Livrables Attendus</h2>
+                <div class="deliverables">
+                    <div class="card compact">
+                        <span class="badge small">30%</span>
+                        <h4>Navigation</h4>
+                        <p>SLAM + évitement obstacles</p>
+                    </div>
+                    <div class="card compact">
+                        <span class="badge small">25%</span>
+                        <h4>Dashboard Web</h4>
+                        <p>Carte live, contrôles</p>
+                    </div>
+                    <div class="card compact">
+                        <span class="badge small">20%</span>
+                        <h4>Interface utilisateur</h4>
+                        <p>Accessibilité, UX</p>
+                    </div>
+                    <div class="card compact">
+                        <span class="badge small">15%</span>
+                        <h4>Documentation</h4>
+                        <p>Architecture, API</p>
+                    </div>
+                    <div class="card compact">
+                        <span class="badge small">10%</span>
+                        <h4>Soutenance</h4>
+                        <p>Démo + scénario</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Planning commun -->
+            <section data-background-color="#0f3460">
+                <h2>Planning</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="badge small">S1-S2</span>
+                        <p>Specs & Archi</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="badge small">S3-S6</span>
+                        <p>Dev Sprints</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="badge small">S7-S8</span>
+                        <p>Intégration</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="badge small">S9-S10</span>
+                        <p>Démo Finale</p>
+                    </div>
+                </div>
+                <div class="card center">
+                    <p>Travail en équipe de 4-5 personnes</p>
+                    <p>Méthodologie Agile (Sprints de 2 semaines)</p>
+                </div>
+            </section>
+
+            <!-- Lien avec cours IoT -->
+            <section data-background-color="#1a1a2e">
+                <h2>Compétences IoT Appliquées</h2>
+                <div class="grid-2">
+                    <div class="card">
+                        <h4>Projet Flipper</h4>
+                        <ul>
+                            <li>Électronique (boutons, LEDs)</li>
+                            <li>Programmation ESP32</li>
+                            <li>Protocoles (MQTT, WebSocket)</li>
+                            <li>Backend Node.js</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4>Projet Robot</h4>
+                        <ul>
+                            <li>Capteurs (LiDAR, IMU)</li>
+                            <li>Protocoles (ROS, MQTT)</li>
+                            <li>Communication temps réel</li>
+                            <li>API & Dashboard</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="stack-note">Les compétences acquises en cours IoT (MQTT, ESP32) sont directement applicables</p>
+            </section>
+
+            <!-- Ressources -->
+            <section data-background-color="#16213e">
+                <h2>Ressources</h2>
+                <div class="grid-2">
+                    <div class="card">
+                        <h4>Flipper</h4>
+                        <ul>
+                            <li>Three.js Journey (tuto)</li>
+                            <li>Cannon.js documentation</li>
+                            <li>Visual Pinball (inspiration)</li>
+                            <li>ESP32 Arduino examples</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4>Robotique</h4>
+                        <ul>
+                            <li>ROS 2 Humble tutorials</li>
+                            <li>Nav2 documentation</li>
+                            <li>TurtleBot3 guides</li>
+                            <li>Gazebo simulation</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Comparatif Forces/Faiblesses -->
+            <section data-background-color="#0f3460">
+                <h2>Flipper : Forces & Faiblesses</h2>
+                <div class="grid-2">
+                    <div class="card strength">
+                        <h4>Forces</h4>
+                        <ul>
+                            <li>Résultat visuel impressionnant</li>
+                            <li>Gameplay fun et testable</li>
+                            <li>Hardware tangible (démo physique)</li>
+                            <li>Beaucoup de ressources Three.js</li>
+                        </ul>
+                    </div>
+                    <div class="card weakness">
+                        <h4>Faiblesses</h4>
+                        <ul>
+                            <li>Physique 3D complexe à calibrer</li>
+                            <li>Sync multi-écrans délicate</li>
+                            <li>Debugging hardware difficile</li>
+                            <li>Dépendant du matériel dispo</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Flipper Difficultés -->
+            <section data-background-color="#16213e">
+                <h2>Flipper : Difficultés</h2>
+                <div class="difficulty-list">
+                    <div class="card compact">
+                        <span class="badge warning">Haute</span>
+                        <p>Moteur physique : réglage réaliste des rebonds, gravité, friction</p>
+                    </div>
+                    <div class="card compact">
+                        <span class="badge warning">Haute</span>
+                        <p>Latence WebSocket : réactivité critique pour le gameplay</p>
+                    </div>
+                    <div class="card compact">
+                        <span class="badge info">Moyenne</span>
+                        <p>Câblage ESP32 : connexions, debounce boutons</p>
+                    </div>
+                    <div class="card compact">
+                        <span class="badge info">Moyenne</span>
+                        <p>Sync des 3 écrans : état partagé cohérent</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Robot Forces/Faiblesses -->
+            <section data-background-color="#2d4059">
+                <h2>Robot : Forces & Faiblesses</h2>
+                <div class="grid-2">
+                    <div class="card strength">
+                        <h4>Forces</h4>
+                        <ul>
+                            <li>Beaucoup de packages ROS prêts à l'emploi</li>
+                            <li>Tutoriels et recettes disponibles</li>
+                            <li>Simulation possible (Gazebo)</li>
+                            <li>Compétences IA/ML recherchées</li>
+                        </ul>
+                    </div>
+                    <div class="card weakness">
+                        <h4>Faiblesses</h4>
+                        <ul>
+                            <li>Écosystème ROS à appréhender</li>
+                            <li>Accès robot physique limité</li>
+                            <li>Debugging nodes distribués</li>
+                            <li>Résultat moins "visuel" qu'un jeu</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Robot Difficultés -->
+            <section data-background-color="#16213e">
+                <h2>Robot : Difficultés</h2>
+                <div class="difficulty-list">
+                    <div class="card compact">
+                        <span class="badge info">Moyenne</span>
+                        <p>Installation ROS 2 : simplifié avec Docker</p>
+                    </div>
+                    <div class="card compact">
+                        <span class="badge info">Moyenne</span>
+                        <p>SLAM : packages Nav2 prêts à l'emploi</p>
+                    </div>
+                    <div class="card compact">
+                        <span class="badge info">Moyenne</span>
+                        <p>Comprendre l'écosystème ROS (topics, nodes, services)</p>
+                    </div>
+                    <div class="card compact">
+                        <span class="badge info">Moyenne</span>
+                        <p>ROS Bridge : intégration web ↔ robot</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tableau comparatif -->
+            <section data-background-color="#1a1a2e">
+                <h2>Comparatif Rapide</h2>
+                <table class="compare-table">
+                    <tr>
+                        <th></th>
+                        <th>Flipper</th>
+                        <th>Robot</th>
+                    </tr>
+                    <tr>
+                        <td>Difficulté technique</td>
+                        <td>⭐⭐⭐</td>
+                        <td>⭐⭐⭐</td>
+                    </tr>
+                    <tr>
+                        <td>Setup initial</td>
+                        <td>Moyen</td>
+                        <td>Moyen (Docker)</td>
+                    </tr>
+                    <tr>
+                        <td>Hardware requis</td>
+                        <td>ESP32 + composants</td>
+                        <td>VM/Docker + robot</td>
+                    </tr>
+                    <tr>
+                        <td>Démo finale</td>
+                        <td>Très visuelle</td>
+                        <td>Impressionnante</td>
+                    </tr>
+                    <tr>
+                        <td>Profil idéal</td>
+                        <td>3D / Hardware</td>
+                        <td>IA / Systèmes</td>
+                    </tr>
+                </table>
+            </section>
+
+            <!-- Choix du projet -->
+            <section data-background-color="#0f3460">
+                <h2>Choix du Projet</h2>
+                <div class="grid-2">
+                    <div class="card center highlight">
+                        <h3>Flipper</h3>
+                        <p>Si vous aimez...</p>
+                        <ul class="center-list">
+                            <li>Le développement 3D / WebGL</li>
+                            <li>Bricoler du hardware</li>
+                            <li>Les jeux vidéo</li>
+                            <li>Les résultats visuels rapides</li>
+                        </ul>
+                    </div>
+                    <div class="card center highlight">
+                        <h3>Robot</h3>
+                        <p>Si vous aimez...</p>
+                        <ul class="center-list">
+                            <li>L'intelligence artificielle</li>
+                            <li>Les systèmes complexes</li>
+                            <li>La robotique / automation</li>
+                            <li>Les défis techniques</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Formation des groupes -->
+            <section data-background-color="#1a1a2e">
+                <h2>Formation des Groupes</h2>
+                <div class="card center">
+                    <h4>Équipes de 4-5 personnes</h4>
+                </div>
+                <div class="grid-2">
+                    <div class="card">
+                        <h4>Rôles suggérés</h4>
+                        <ul>
+                            <li>Lead technique / Archi</li>
+                            <li>Développeur frontend</li>
+                            <li>Développeur backend/IoT</li>
+                            <li>Intégrateur / DevOps</li>
+                            <li>UX / Documentation</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4>Conseils</h4>
+                        <ul>
+                            <li>Mélangez les profils</li>
+                            <li>Au moins 1 personne motivée hardware</li>
+                            <li>Évitez les groupes trop homogènes</li>
+                            <li>Communiquez dès le début</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Prochaines étapes -->
+            <section data-background-color="#16213e">
+                <h2>Prochaines Étapes</h2>
+                <div class="steps">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <p>Réfléchissez à votre préférence</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <p>Formez vos groupes (4-5 pers.)</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">3</span>
+                        <p>Choisissez votre projet en équipe</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">4</span>
+                        <p>Inscrivez-vous sur le formulaire</p>
+                    </div>
+                </div>
+                <p class="stack-note">Date limite d'inscription : à définir</p>
+            </section>
+
+            <!-- Questions -->
+            <section data-background-color="#1a1a2e">
+                <h1>Questions ?</h1>
+                <p>C'est le moment de clarifier vos doutes</p>
+            </section>
+
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            slideNumber: true,
+            transition: 'slide'
+        });
+    </script>
+</body>
+</html>

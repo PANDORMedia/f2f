@@ -1,0 +1,1044 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formation de Formateur IoT</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reset.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/theme/black.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/monokai.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+
+            <!-- ===== TITRE ===== -->
+            <section data-background-color="#0f0c29">
+                <div class="title-slide">
+                    <div class="category-badge">Formation de Formateur</div>
+                    <div class="icon-container">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h1>Internet of Things</h1>
+                    <div class="title-meta">
+                        <span class="level-badge">Niveau BAC+3</span>
+                        <span class="duration-badge"><i class="fas fa-clock"></i> 2 Jours</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== AGENDA ===== -->
+            <section data-background-color="#1a1a2e">
+                <h2><i class="fas fa-route"></i> Programme</h2>
+                <div class="two-columns">
+                    <div class="card glass">
+                        <div class="card-header jour1">Jour 1 - Le Cours IoT</div>
+                        <ul class="agenda-list">
+                            <li>Contenu & objectifs pédagogiques</li>
+                            <li>Stack technique</li>
+                            <li>Travaux pratiques</li>
+                            <li>Gestion grands groupes (60+)</li>
+                        </ul>
+                    </div>
+                    <div class="card glass">
+                        <div class="card-header jour2">Jour 2 - Pédagogie</div>
+                        <ul class="agenda-list">
+                            <li>Techniques pédagogiques</li>
+                            <li>Gestion des problèmes</li>
+                            <li>Evaluation & feedback</li>
+                            <li>Boîte à outils formateur</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== JOUR 1 - INTRO ===== -->
+            <section data-background-color="#00416A">
+                <div class="day-intro">
+                    <span class="day-badge">JOUR 1</span>
+                    <h1>Le Cours IoT</h1>
+                    <p>Contenu, Stack & Organisation</p>
+                </div>
+            </section>
+
+            <!-- ===== OBJECTIFS ===== -->
+            <section data-background-color="#1e1e2e">
+                <h2><i class="fas fa-bullseye"></i> Objectifs Pédagogiques</h2>
+                <div class="objectives-grid">
+                    <div class="objective-card">
+                        <div class="obj-icon"><i class="fas fa-brain"></i></div>
+                        <h4>Comprendre</h4>
+                        <p>Architecture, protocoles, sécurité</p>
+                    </div>
+                    <div class="objective-card fragment">
+                        <div class="obj-icon"><i class="fas fa-hammer"></i></div>
+                        <h4>Concevoir</h4>
+                        <p>Systèmes IoT end-to-end</p>
+                    </div>
+                    <div class="objective-card fragment">
+                        <div class="obj-icon"><i class="fas fa-code"></i></div>
+                        <h4>Développer</h4>
+                        <p>Firmware, backend, interfaces</p>
+                    </div>
+                    <div class="objective-card fragment">
+                        <div class="obj-icon"><i class="fas fa-rocket"></i></div>
+                        <h4>Déployer</h4>
+                        <p>Solutions scalables</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== COMPÉTENCES OVERVIEW ===== -->
+            <section data-background-color="#1e1e2e">
+                <h2><i class="fas fa-graduation-cap"></i> Compétences Visées</h2>
+                <div class="competences-grid">
+                    <div class="comp-item fragment">
+                        <span class="comp-badge">C1</span>
+                        <span>Électronique & Capteurs</span>
+                    </div>
+                    <div class="comp-item fragment">
+                        <span class="comp-badge">C2</span>
+                        <span>Programmation Embarquée</span>
+                    </div>
+                    <div class="comp-item fragment">
+                        <span class="comp-badge">C3</span>
+                        <span>Protocoles de Communication</span>
+                    </div>
+                    <div class="comp-item fragment">
+                        <span class="comp-badge optional">C4</span>
+                        <span>Cloud & Backend <em class="optional-tag">(Facultatif web)</em></span>
+                    </div>
+                    <div class="comp-item fragment">
+                        <span class="comp-badge">C5</span>
+                        <span>Sécurité IoT</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== C1 DÉTAIL ===== -->
+            <section data-background-color="#1e1e2e">
+                <h2><span class="comp-badge-title">C1</span> Électronique & Capteurs</h2>
+                <div class="comp-detail">
+                    <div class="detail-section">
+                        <h4>Notions à maîtriser</h4>
+                        <ul>
+                            <li>Lecture de datasheets (pinout, voltage, protocole)</li>
+                            <li>Différence analogique / numérique (ADC, GPIO)</li>
+                            <li>Câblage breadboard, résistances pull-up/down</li>
+                            <li>Alimentation (3.3V vs 5V, régulateurs)</li>
+                        </ul>
+                    </div>
+                    <div class="detail-section">
+                        <h4>Points de cours</h4>
+                        <ul>
+                            <li>Capteurs: DHT22, BMP280, ultrason, PIR, LDR</li>
+                            <li>Actionneurs: LED, servo, relais, buzzer</li>
+                            <li>Utilisation du multimètre</li>
+                        </ul>
+                    </div>
+                    <div class="detail-section">
+                        <h4>Objectif pédagogique</h4>
+                        <p>L'étudiant sait câbler un capteur à partir de sa datasheet et lire ses valeurs</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== C2 DÉTAIL ===== -->
+            <section data-background-color="#1e1e2e">
+                <h2><span class="comp-badge-title">C2</span> Programmation Embarquée</h2>
+                <div class="comp-detail">
+                    <div class="detail-section">
+                        <h4>Notions à maîtriser</h4>
+                        <ul>
+                            <li>Structure d'un programme Arduino (setup/loop)</li>
+                            <li>GPIO: pinMode, digitalRead/Write, analogRead</li>
+                            <li>Interruptions et timers</li>
+                            <li>Gestion mémoire (SRAM vs Flash, variables globales)</li>
+                        </ul>
+                    </div>
+                    <div class="detail-section">
+                        <h4>Points de cours</h4>
+                        <ul>
+                            <li>C++ embarqué: pointeurs, références, classes</li>
+                            <li>Bibliothèques: Wire (I2C), SPI, Serial</li>
+                            <li>Debug: Serial.print, LED status, watchdog</li>
+                        </ul>
+                    </div>
+                    <div class="detail-section">
+                        <h4>Objectif pédagogique</h4>
+                        <p>L'étudiant écrit un firmware fonctionnel gérant capteurs et actionneurs</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== C3 DÉTAIL ===== -->
+            <section data-background-color="#1e1e2e">
+                <h2><span class="comp-badge-title">C3</span> Protocoles de Communication</h2>
+                <div class="comp-detail">
+                    <div class="detail-section">
+                        <h4>Notions à maîtriser</h4>
+                        <ul>
+                            <li>WiFi: connexion, scan, mode AP vs Station</li>
+                            <li>MQTT: publish/subscribe, topics, QoS, retain</li>
+                            <li>HTTP/REST: GET, POST, JSON parsing</li>
+                            <li>BLE/LoRa (introduction)</li>
+                        </ul>
+                    </div>
+                    <div class="detail-section">
+                        <h4>Points de cours</h4>
+                        <ul>
+                            <li>Architecture client/broker MQTT</li>
+                            <li>Format des topics (hiérarchie, wildcards)</li>
+                            <li>Sérialisation JSON (ArduinoJson)</li>
+                        </ul>
+                    </div>
+                    <div class="detail-section">
+                        <h4>Objectif pédagogique</h4>
+                        <p>L'étudiant connecte un device au réseau et échange des données via MQTT</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== C4 DÉTAIL ===== -->
+            <section data-background-color="#1e1e2e">
+                <h2><span class="comp-badge-title optional">C4</span> Cloud & Backend <span class="optional-label">Facultatif cibles web</span></h2>
+                <div class="comp-detail">
+                    <div class="detail-section">
+                        <h4>Notions à maîtriser</h4>
+                        <ul>
+                            <li>Time-series DB: concepts, requêtes InfluxDB</li>
+                            <li>Docker basics: images, containers, compose</li>
+                            <li><span class="optional-inline">Node-RED</span> Flows, nodes, wiring</li>
+                            <li><span class="optional-inline">Grafana</span> Panels, variables, alertes</li>
+                        </ul>
+                    </div>
+                    <div class="detail-section">
+                        <h4>Points de cours</h4>
+                        <ul>
+                            <li>Pipeline MQTT → InfluxDB</li>
+                            <li>Stockage et requêtes temporelles</li>
+                            <li><span class="optional-inline">Facultatif</span> APIs REST Node-RED</li>
+                            <li><span class="optional-inline">Facultatif</span> Dashboards Grafana</li>
+                        </ul>
+                    </div>
+                    <div class="detail-section">
+                        <h4>Objectif pédagogique</h4>
+                        <p>L'étudiant stocke les données capteurs dans une base time-series</p>
+                    </div>
+                    <div class="detail-section link-section">
+                        <h4><i class="fas fa-link"></i> Lien cours Dataviz</h4>
+                        <p>Node-RED et Grafana sont approfondis dans le cours de Data Visualization</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== C5 DÉTAIL ===== -->
+            <section data-background-color="#1e1e2e">
+                <h2><span class="comp-badge-title">C5</span> Sécurité IoT</h2>
+                <div class="comp-detail">
+                    <div class="detail-section">
+                        <h4>Notions à maîtriser</h4>
+                        <ul>
+                            <li>Menaces IoT: OWASP Top 10 IoT</li>
+                            <li>Chiffrement: TLS/SSL, certificats</li>
+                            <li>Authentification: username/password, tokens JWT</li>
+                            <li>Firmware updates sécurisés (OTA)</li>
+                        </ul>
+                    </div>
+                    <div class="detail-section">
+                        <h4>Points de cours</h4>
+                        <ul>
+                            <li>Configuration MQTT avec TLS</li>
+                            <li>Gestion des credentials (pas en dur!)</li>
+                            <li>Analyse de vulnérabilités basique</li>
+                        </ul>
+                    </div>
+                    <div class="detail-section">
+                        <h4>Objectif pédagogique</h4>
+                        <p>L'étudiant sécurise les communications et identifie les failles courantes</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== STRUCTURE COURS ===== -->
+            <section data-background-color="#1e3c72">
+                <h2><i class="fas fa-book-open"></i> Structure du Cours</h2>
+                <div class="modules-grid">
+                    <div class="module-item fragment">
+                        <span class="mod-num">01</span>
+                        <div class="mod-content">
+                            <strong>Fondamentaux</strong>
+                            <span class="mod-hours">4h</span>
+                        </div>
+                    </div>
+                    <div class="module-item fragment">
+                        <span class="mod-num">02</span>
+                        <div class="mod-content">
+                            <strong>Hardware</strong>
+                            <span class="mod-hours">8h</span>
+                        </div>
+                    </div>
+                    <div class="module-item fragment">
+                        <span class="mod-num">03</span>
+                        <div class="mod-content">
+                            <strong>Programmation</strong>
+                            <span class="mod-hours">12h</span>
+                        </div>
+                    </div>
+                    <div class="module-item fragment">
+                        <span class="mod-num">04</span>
+                        <div class="mod-content">
+                            <strong>Communication</strong>
+                            <span class="mod-hours">10h</span>
+                        </div>
+                    </div>
+                    <div class="module-item fragment">
+                        <span class="mod-num">05</span>
+                        <div class="mod-content">
+                            <strong>Backend & Data</strong>
+                            <span class="mod-hours">8h</span>
+                        </div>
+                    </div>
+                    <div class="module-item fragment">
+                        <span class="mod-num">06</span>
+                        <div class="mod-content">
+                            <strong>Sécurité & Projet</strong>
+                            <span class="mod-hours">18h</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== STACK TECHNIQUE ===== -->
+            <section data-background-color="#141E30">
+                <h2><i class="fas fa-layer-group"></i> Stack Technique</h2>
+                <div class="stack-diagram">
+                    <div class="stack-layer fragment">
+                        <span class="layer-label">Cloud / Visualisation</span>
+                        <div class="tech-badges">
+                            <span class="tech-badge grafana optional-tech">Grafana*</span>
+                            <span class="tech-badge influx">InfluxDB</span>
+                            <span class="tech-badge nodered optional-tech">Node-RED*</span>
+                        </div>
+                        <span class="stack-note">* Facultatif - voir cours Dataviz</span>
+                    </div>
+                    <div class="stack-connector"><i class="fas fa-arrow-down"></i></div>
+                    <div class="stack-layer fragment">
+                        <span class="layer-label">Broker</span>
+                        <div class="tech-badges">
+                            <span class="tech-badge mosquitto">Mosquitto</span>
+                            <span class="tech-badge mqtt">MQTT</span>
+                        </div>
+                    </div>
+                    <div class="stack-connector"><i class="fas fa-arrow-down"></i></div>
+                    <div class="stack-layer fragment">
+                        <span class="layer-label">Gateway</span>
+                        <div class="tech-badges">
+                            <span class="tech-badge rpi">Raspberry Pi</span>
+                            <span class="tech-badge docker">Docker</span>
+                        </div>
+                    </div>
+                    <div class="stack-connector"><i class="fas fa-arrow-down"></i></div>
+                    <div class="stack-layer fragment">
+                        <span class="layer-label">Devices</span>
+                        <div class="tech-badges">
+                            <span class="tech-badge esp32">ESP32</span>
+                            <span class="tech-badge arduino">Arduino</span>
+                            <span class="tech-badge sensors">Capteurs</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== HARDWARE ===== -->
+            <section data-background-color="#141E30">
+                <h2><i class="fas fa-microchip"></i> Hardware Recommandé</h2>
+                <div class="hardware-grid">
+                    <div class="hw-card fragment">
+                        <h4>ESP32 DevKit</h4>
+                        <span class="hw-price">5-10€/étudiant</span>
+                    </div>
+                    <div class="hw-card fragment">
+                        <h4>Kit Capteurs</h4>
+                        <span class="hw-price">15-20€/étudiant</span>
+                    </div>
+                    <div class="hw-card fragment">
+                        <h4>Actionneurs</h4>
+                        <span class="hw-price">10€/étudiant</span>
+                    </div>
+                    <div class="hw-card fragment">
+                        <h4>Raspberry Pi</h4>
+                        <span class="hw-price">1 pour 10 étudiants</span>
+                    </div>
+                </div>
+                <div class="budget-total fragment">
+                    Budget total: <strong>35-50€/étudiant</strong>
+                </div>
+            </section>
+
+            <!-- ===== OUTILS DEV ===== -->
+            <section data-background-color="#141E30">
+                <h2><i class="fas fa-code"></i> Outils de Développement</h2>
+                <div class="tools-row">
+                    <div class="tool-item fragment">
+                        <div class="tool-icon vscode"><i class="fas fa-code"></i></div>
+                        <span>VS Code + PlatformIO</span>
+                    </div>
+                    <div class="tool-item fragment">
+                        <div class="tool-icon arduino"><i class="fas fa-circle-nodes"></i></div>
+                        <span>Arduino IDE 2.x</span>
+                    </div>
+                    <div class="tool-item fragment">
+                        <div class="tool-icon mqtt"><i class="fas fa-satellite-dish"></i></div>
+                        <span>MQTT Explorer</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== DOCKER ===== -->
+            <section data-background-color="#141E30">
+                <h2><i class="fas fa-docker"></i> Infrastructure Backend</h2>
+                <pre><code class="language-yaml" data-trim data-line-numbers>
+# docker-compose.yml
+version: '3.8'
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2
+    ports: ["1883:1883"]
+  influxdb:
+    image: influxdb:2.7
+    ports: ["8086:8086"]
+  # Facultatif - voir cours Dataviz
+  nodered:
+    image: nodered/node-red
+    ports: ["1880:1880"]
+  grafana:
+    image: grafana/grafana
+    ports: ["3000:3000"]
+                </code></pre>
+            </section>
+
+            <!-- ===== TPs ===== -->
+            <section data-background-color="#134E5E">
+                <h2><i class="fas fa-flask"></i> Travaux Pratiques</h2>
+                <div class="tp-list">
+                    <div class="tp-item fragment"><span class="tp-num">TP1</span> Hello World IoT <span class="tp-h">2h</span></div>
+                    <div class="tp-item fragment"><span class="tp-num">TP2</span> Connexion WiFi <span class="tp-h">3h</span></div>
+                    <div class="tp-item fragment"><span class="tp-num">TP3</span> MQTT Basics <span class="tp-h">3h</span></div>
+                    <div class="tp-item fragment"><span class="tp-num">TP4</span> Dashboard (Node-RED + Grafana) <em class="optional-tag">Facultatif</em> <span class="tp-h">4h</span></div>
+                    <div class="tp-item fragment"><span class="tp-num">TP5</span> Sécurité (TLS, JWT) <span class="tp-h">3h</span></div>
+                    <div class="tp-item fragment"><span class="tp-num">TP6</span> Projet Final <span class="tp-h">8h+</span></div>
+                </div>
+            </section>
+
+            <!-- ===== POINTS ATTENTION TPs ===== -->
+            <section data-background-color="#134E5E">
+                <h2><i class="fas fa-exclamation-circle"></i> Points d'Attention TPs</h2>
+                <div class="attention-list">
+                    <div class="att-item warning fragment">
+                        <i class="fas fa-bolt"></i>
+                        <span><strong>Alimentation:</strong> Câbles USB de qualité!</span>
+                    </div>
+                    <div class="att-item danger fragment">
+                        <i class="fas fa-wifi"></i>
+                        <span><strong>WiFi:</strong> 60 ESP32 sur 1 AP = désastre</span>
+                    </div>
+                    <div class="att-item info fragment">
+                        <i class="fas fa-download"></i>
+                        <span><strong>Drivers:</strong> Pré-installer CH340/CP2102</span>
+                    </div>
+                    <div class="att-item success fragment">
+                        <i class="fas fa-clone"></i>
+                        <span><strong>Backup:</strong> Code de secours prêt à flasher</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== PROJETS ===== -->
+            <section data-background-color="#134E5E">
+                <h2><i class="fas fa-project-diagram"></i> Idées Projets</h2>
+                <div class="projects-grid">
+                    <div class="project-tag fragment">Station Météo</div>
+                    <div class="project-tag fragment">Arrosage Auto</div>
+                    <div class="project-tag fragment">Contrôle d'Accès</div>
+                    <div class="project-tag fragment">Parking Intelligent</div>
+                    <div class="project-tag fragment">Wearable Santé</div>
+                    <div class="project-tag fragment">Asset Tracking</div>
+                </div>
+            </section>
+
+            <!-- ===== PROJETS HETIC ===== -->
+            <section data-background-color="#134E5E">
+                <h2><i class="fas fa-graduation-cap"></i> Projets HETIC Web3</h2>
+                <div class="two-columns">
+                    <div class="card glass">
+                        <div class="card-header jour1">Projet Flipper</div>
+                        <ul class="agenda-list">
+                            <li>Flipper virtuel 3D (Three.js)</li>
+                            <li>Contrôleurs physiques ESP32</li>
+                            <li>MQTT + WebSocket</li>
+                        </ul>
+                    </div>
+                    <div class="card glass">
+                        <div class="card-header jour2">Projet Robotique</div>
+                        <ul class="agenda-list">
+                            <li>Robot d'assistance (ROS 2)</li>
+                            <li>Navigation autonome SLAM</li>
+                            <li>Dashboard web temps réel</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="note">Voir présentations dédiées dans /presentation_projet_*</p>
+            </section>
+
+            <!-- ===== GESTION 60+ ===== -->
+            <section data-background-color="#4A00E0">
+                <h2><i class="fas fa-users"></i> Gestion de 60+ Étudiants</h2>
+                <div class="big-number">
+                    <span class="number">60+</span>
+                </div>
+            </section>
+
+            <!-- ===== ORGANISATION ===== -->
+            <section data-background-color="#4A00E0">
+                <h2><i class="fas fa-sitemap"></i> Organisation</h2>
+                <div class="org-list">
+                    <div class="org-item fragment">
+                        <i class="fas fa-user-friends"></i>
+                        <div>
+                            <strong>Binômes/Trinômes</strong>
+                            <p>2-3 étudiants par poste</p>
+                        </div>
+                    </div>
+                    <div class="org-item fragment">
+                        <i class="fas fa-users-cog"></i>
+                        <div>
+                            <strong>Îlots de 6-8</strong>
+                            <p>Chef d'îlot = expert qui aide</p>
+                        </div>
+                    </div>
+                    <div class="org-item fragment">
+                        <i class="fas fa-random"></i>
+                        <div>
+                            <strong>Rotation des Rôles</strong>
+                            <p>Codeur / Testeur / Doc</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== SUPPORT PYRAMIDE ===== -->
+            <section data-background-color="#4A00E0">
+                <h2><i class="fas fa-hands-helping"></i> Système de Support</h2>
+                <div class="pyramid">
+                    <div class="pyr-level l1 fragment">Documentation / FAQ</div>
+                    <div class="pyr-level l2 fragment">Demander au voisin</div>
+                    <div class="pyr-level l3 fragment">Chef d'îlot</div>
+                    <div class="pyr-level l4 fragment">Formateur</div>
+                </div>
+                <p class="note fragment">Essayer niveaux 1-3 avant d'appeler le formateur</p>
+            </section>
+
+            <!-- ===== OUTILS GROUPES ===== -->
+            <section data-background-color="#4A00E0">
+                <h2><i class="fas fa-tools"></i> Outils Grands Groupes</h2>
+                <div class="tools-list-simple">
+                    <div class="tool-simple fragment"><i class="fab fa-slack"></i> Slack/Discord - Canal #help</div>
+                    <div class="tool-simple fragment"><i class="fab fa-github"></i> GitHub Classroom</div>
+                    <div class="tool-simple fragment"><i class="fas fa-broadcast-tower"></i> VS Code Live Share</div>
+                    <div class="tool-simple fragment"><i class="fas fa-stopwatch"></i> Timer visible</div>
+                </div>
+            </section>
+
+            <!-- ===== RÉSEAU ===== -->
+            <section data-background-color="#4A00E0">
+                <h2><i class="fas fa-network-wired"></i> Infrastructure Réseau</h2>
+                <div class="two-cols-simple">
+                    <div class="col-bad fragment">
+                        <h4><i class="fas fa-times"></i> Éviter</h4>
+                        <ul>
+                            <li>1 seul AP pour 60 devices</li>
+                            <li>Réseau école saturé</li>
+                            <li>DHCP insuffisant</li>
+                        </ul>
+                    </div>
+                    <div class="col-good fragment">
+                        <h4><i class="fas fa-check"></i> Recommandé</h4>
+                        <ul>
+                            <li>1 AP par îlot (10 devices)</li>
+                            <li>Réseau IoT dédié</li>
+                            <li>Large pool DHCP</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== JOUR 2 - INTRO ===== -->
+            <section data-background-color="#C33764">
+                <div class="day-intro">
+                    <span class="day-badge">JOUR 2</span>
+                    <h1>Pédagogie & Gestion</h1>
+                    <p>Formation de Formateur</p>
+                </div>
+            </section>
+
+            <!-- ===== CYCLE APPRENTISSAGE ===== -->
+            <section data-background-color="#11998e">
+                <h2><i class="fas fa-sync-alt"></i> Cycle d'Apprentissage</h2>
+                <div class="cycle">
+                    <div class="cycle-step fragment">
+                        <span class="cycle-num">1</span>
+                        <span>Démonstration</span>
+                    </div>
+                    <div class="cycle-arrow">→</div>
+                    <div class="cycle-step fragment">
+                        <span class="cycle-num">2</span>
+                        <span>Pratique guidée</span>
+                    </div>
+                    <div class="cycle-arrow">→</div>
+                    <div class="cycle-step fragment">
+                        <span class="cycle-num">3</span>
+                        <span>Pratique autonome</span>
+                    </div>
+                    <div class="cycle-arrow">→</div>
+                    <div class="cycle-step fragment">
+                        <span class="cycle-num">4</span>
+                        <span>Feedback</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== ENGAGEMENT ===== -->
+            <section data-background-color="#11998e">
+                <h2><i class="fas fa-magic"></i> Techniques d'Engagement</h2>
+                <div class="engage-list">
+                    <div class="engage-item fragment">
+                        <i class="fas fa-question-circle"></i>
+                        <strong>Questionnement Socratique</strong> - Guider par des questions
+                    </div>
+                    <div class="engage-item fragment">
+                        <i class="fas fa-bug"></i>
+                        <strong>Erreurs Intentionnelles</strong> - "Trouvez les 3 bugs"
+                    </div>
+                    <div class="engage-item fragment">
+                        <i class="fas fa-trophy"></i>
+                        <strong>Mini-Challenges</strong> - Compétition amicale
+                    </div>
+                    <div class="engage-item fragment">
+                        <i class="fas fa-poll"></i>
+                        <strong>Sondages Live</strong> - Mentimeter, Kahoot
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== RYTHME ===== -->
+            <section data-background-color="#11998e">
+                <h2><i class="fas fa-clock"></i> Rythme de Session</h2>
+                <div class="rhythm">
+                    <div class="rhythm-block theory fragment">
+                        <span class="time">15-20min</span>
+                        <span class="label">Théorie</span>
+                    </div>
+                    <div class="rhythm-block practice fragment">
+                        <span class="time">30-40min</span>
+                        <span class="label">Pratique</span>
+                    </div>
+                    <div class="rhythm-block review fragment">
+                        <span class="time">10min</span>
+                        <span class="label">Review</span>
+                    </div>
+                    <div class="rhythm-block break fragment">
+                        <span class="time">10min</span>
+                        <span class="label">Pause</span>
+                    </div>
+                </div>
+                <p class="note fragment">Jamais plus de 20 min de théorie d'affilée</p>
+            </section>
+
+            <!-- ===== DIFFÉRENCIATION ===== -->
+            <section data-background-color="#11998e">
+                <h2><i class="fas fa-universal-access"></i> Différenciation</h2>
+                <div class="diff-grid">
+                    <div class="diff-card beginner fragment">
+                        <i class="fas fa-seedling"></i>
+                        <strong>Débutants</strong>
+                        <p>Code squelette, pas à pas, pairing</p>
+                    </div>
+                    <div class="diff-card intermediate fragment">
+                        <i class="fas fa-tree"></i>
+                        <strong>Intermédiaires</strong>
+                        <p>Consignes générales, documentation</p>
+                    </div>
+                    <div class="diff-card advanced fragment">
+                        <i class="fas fa-mountain"></i>
+                        <strong>Avancés</strong>
+                        <p>Challenges bonus, rôle mentor</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== PROBLÈMES TECHNIQUES ===== -->
+            <section data-background-color="#b31217">
+                <h2><i class="fas fa-bug"></i> Problèmes Techniques</h2>
+                <div class="problems-grid">
+                    <div class="problem fragment">
+                        <strong>ESP32 Non Reconnu</strong>
+                        <p>→ Drivers, câble, port USB, rechange</p>
+                    </div>
+                    <div class="problem fragment">
+                        <strong>WiFi Échoue</strong>
+                        <p>→ SSID copié, 2.4GHz, hotspot backup</p>
+                    </div>
+                    <div class="problem fragment">
+                        <strong>Upload Bloqué</strong>
+                        <p>→ Bouton BOOT, réduire speed, fermer Serial</p>
+                    </div>
+                    <div class="problem fragment">
+                        <strong>MQTT Fail</strong>
+                        <p>→ Ping broker, port 1883, client ID unique</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== PROBLÈMES HUMAINS ===== -->
+            <section data-background-color="#b31217">
+                <h2><i class="fas fa-users-slash"></i> Problèmes Humains</h2>
+                <div class="human-grid">
+                    <div class="human-problem fragment">
+                        <strong>Étudiant perdu</strong>
+                        <span class="solutions">Pairing, code secours, rattrapage</span>
+                    </div>
+                    <div class="human-problem fragment">
+                        <strong>Étudiant trop rapide</strong>
+                        <span class="solutions">Challenges bonus, rôle mentor</span>
+                    </div>
+                    <div class="human-problem fragment">
+                        <strong>Groupe bavard</strong>
+                        <span class="solutions">Timer visible, compétition, pause</span>
+                    </div>
+                    <div class="human-problem fragment">
+                        <strong>Étudiant frustré</strong>
+                        <span class="solutions">Écoute, discussion privée</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== KIT SURVIE ===== -->
+            <section data-background-color="#b31217">
+                <h2><i class="fas fa-first-aid"></i> Kit de Survie</h2>
+                <div class="kit-grid">
+                    <div class="kit-section fragment">
+                        <h4>Matériel</h4>
+                        <p>5 ESP32 rechange, 10 câbles USB, breadboards, multimètre</p>
+                    </div>
+                    <div class="kit-section fragment">
+                        <h4>Numérique</h4>
+                        <p>Clé USB code, VM préconfigurée, hotspot 4G, slides offline</p>
+                    </div>
+                    <div class="kit-section fragment">
+                        <h4>Documents</h4>
+                        <p>Cheatsheets imprimées, schémas câblage, FAQ</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== PLAN B ===== -->
+            <section data-background-color="#b31217">
+                <h2><i class="fas fa-shield-alt"></i> Plan B - Crises</h2>
+                <div class="crisis-list">
+                    <div class="crisis fragment">
+                        <span class="crisis-scenario"><i class="fas fa-wifi"></i> Réseau HS</span>
+                        <span class="crisis-solution">→ Mode AP, démos locales</span>
+                    </div>
+                    <div class="crisis fragment">
+                        <span class="crisis-scenario"><i class="fas fa-server"></i> Serveur planté</span>
+                        <span class="crisis-solution">→ Mosquitto local laptop</span>
+                    </div>
+                    <div class="crisis fragment">
+                        <span class="crisis-scenario"><i class="fas fa-plug"></i> Panne électrique</span>
+                        <span class="crisis-solution">→ Batteries, théorie papier</span>
+                    </div>
+                    <div class="crisis fragment">
+                        <span class="crisis-scenario"><i class="fas fa-box-open"></i> Matériel absent</span>
+                        <span class="crisis-solution">→ Simulateur Wokwi</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== COMMUNICATION ===== -->
+            <section data-background-color="#2563eb">
+                <h2><i class="fas fa-microphone"></i> Présentation</h2>
+                <div class="tips-list">
+                    <div class="tip fragment"><strong>10-20-30:</strong> 10 slides, 20 min, police 30pt</div>
+                    <div class="tip fragment"><strong>Show don't tell:</strong> Démo live > 1000 mots</div>
+                    <div class="tip fragment"><strong>Répétition espacée:</strong> Concept → Pratique → Rappel</div>
+                    <div class="tip fragment"><strong>Analogies:</strong> "MQTT = La Poste avec boîtes aux lettres"</div>
+                </div>
+            </section>
+
+            <!-- ===== DROIT DE NE PAS SAVOIR ===== -->
+            <section data-background-color="#2563eb">
+                <h2><i class="fas fa-user-shield"></i> Le Droit de Ne Pas Savoir</h2>
+                <div class="card glass" style="max-width: 80%; margin: 0 auto;">
+                    <p style="font-size: 1.1em; text-align: center; margin-bottom: 0.8em;">
+                        <strong>Un formateur n'est pas omniscient.</strong>
+                    </p>
+                </div>
+                <div class="tips-list">
+                    <div class="tip fragment"><strong>Honnêteté :</strong> "Je ne sais pas, mais je vais chercher"</div>
+                    <div class="tip fragment"><strong>Modèle :</strong> Montrer comment on cherche une réponse</div>
+                    <div class="tip fragment"><strong>Collaboration :</strong> "Cherchons ensemble dans la doc"</div>
+                    <div class="tip fragment"><strong>Suivi :</strong> "Je reviens vers vous avec la réponse"</div>
+                </div>
+                <p class="note fragment">Avouer ses limites renforce la crédibilité, pas l'inverse</p>
+            </section>
+
+            <!-- ===== ÉCOUTE ===== -->
+            <section data-background-color="#2563eb">
+                <h2><i class="fas fa-ear-listen"></i> Écoute Active</h2>
+                <div class="listen-steps">
+                    <div class="listen-step fragment"><strong>Pause</strong> - Laisser finir</div>
+                    <div class="listen-step fragment"><strong>Reformuler</strong> - "Si je comprends bien..."</div>
+                    <div class="listen-step fragment"><strong>Clarifier</strong> - "Montre-moi où ça bloque"</div>
+                    <div class="listen-step fragment"><strong>Valider</strong> - "Bonne question, voyons ça"</div>
+                </div>
+            </section>
+
+            <!-- ===== QUESTIONS ===== -->
+            <section data-background-color="#2563eb">
+                <h2><i class="fas fa-hand-paper"></i> Gestion des Questions</h2>
+                <div class="questions-list">
+                    <div class="q-item fragment"><span class="q-type good">Bonne</span> Répondre ou noter pour plus tard</div>
+                    <div class="q-item fragment"><span class="q-type redirect">Hors sujet</span> "On verra ça au module X"</div>
+                    <div class="q-item fragment"><span class="q-type bounce">Avancée</span> Rebondir sur la classe</div>
+                    <div class="q-item fragment"><span class="q-type defer">Je sais pas</span> "Je vérifie et reviens"</div>
+                </div>
+            </section>
+
+            <!-- ===== ÉVALUATION ===== -->
+            <section data-background-color="#d97706">
+                <h2><i class="fas fa-chart-line"></i> Types d'Évaluation</h2>
+                <div class="eval-grid">
+                    <div class="eval-card fragment">
+                        <i class="fas fa-seedling"></i>
+                        <strong>Formative</strong>
+                        <p>Quiz, exercices, observations</p>
+                    </div>
+                    <div class="eval-card fragment">
+                        <i class="fas fa-award"></i>
+                        <strong>Sommative</strong>
+                        <p>Projet final, examen, soutenance</p>
+                    </div>
+                    <div class="eval-card fragment">
+                        <i class="fas fa-user-check"></i>
+                        <strong>Auto-évaluation</strong>
+                        <p>Checklist, peer review</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== FEEDBACK ===== -->
+            <section data-background-color="#d97706">
+                <h2><i class="fas fa-comment-dots"></i> Donner du Feedback</h2>
+                <div class="feedback-steps">
+                    <div class="fb-step fragment"><span class="fb-badge positive">+</span> Positif d'abord</div>
+                    <div class="fb-step fragment"><span class="fb-badge constructive">→</span> Constructif ensuite</div>
+                    <div class="fb-step fragment"><span class="fb-badge action">!</span> Action concrète</div>
+                    <div class="fb-step fragment"><span class="fb-badge encourage">★</span> Encouragement</div>
+                </div>
+            </section>
+
+            <!-- ===== FEEDBACK FORMATEUR ===== -->
+            <section data-background-color="#d97706">
+                <h2><i class="fas fa-clipboard-check"></i> Feedback pour Vous</h2>
+                <div class="self-fb-list">
+                    <div class="sfb fragment"><i class="fas fa-poll-h"></i> Sondage fin de session</div>
+                    <div class="sfb fragment"><i class="fas fa-sticky-note"></i> Post-its Exit (vert/rouge/jaune)</div>
+                    <div class="sfb fragment"><i class="fas fa-thermometer-half"></i> Mood check (pouce haut/bas)</div>
+                    <div class="sfb fragment"><i class="fas fa-video"></i> Auto-enregistrement</div>
+                </div>
+            </section>
+
+            <!-- ===== BOÎTE OUTILS ===== -->
+            <section data-background-color="#7c3aed">
+                <h2><i class="fas fa-toolbox"></i> Boîte à Outils</h2>
+                <div class="toolbox">
+                    <div class="tb-item fragment"><strong>Wokwi</strong> - Simulateur ESP32</div>
+                    <div class="tb-item fragment"><strong>Fritzing</strong> - Schémas câblage</div>
+                    <div class="tb-item fragment"><strong>Mentimeter</strong> - Sondages</div>
+                    <div class="tb-item fragment"><strong>GitHub Classroom</strong> - Gestion repos</div>
+                    <div class="tb-item fragment"><strong>Kahoot</strong> - Quiz gamifiés</div>
+                    <div class="tb-item fragment"><strong>Excalidraw</strong> - Dessins collab</div>
+                </div>
+            </section>
+
+            <!-- ===== RESSOURCES ===== -->
+            <section data-background-color="#7c3aed">
+                <h2><i class="fas fa-book-reader"></i> Ressources IoT</h2>
+                <div class="resources">
+                    <div class="res-cat fragment">
+                        <strong>Docs:</strong> Espressif, Random Nerd Tutorials, MQTT Essentials
+                    </div>
+                    <div class="res-cat fragment">
+                        <strong>Vidéos:</strong> Andreas Spiess, GreatScott!, DroneBot Workshop
+                    </div>
+                    <div class="res-cat fragment">
+                        <strong>Communautés:</strong> r/esp32, Arduino Forum, ESP32 Discord
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== POINTS CLÉS JOUR 1 ===== -->
+            <section data-background-color="#1e3c72">
+                <h2><i class="fas fa-key"></i> Points Clés - Jour 1</h2>
+                <div class="keypoints">
+                    <div class="keypoint fragment">
+                        <i class="fas fa-layer-group"></i>
+                        <div class="keypoint-content">
+                            <strong>Stack Simple</strong>
+                            <span>ESP32 + MQTT + Node-RED + Grafana</span>
+                        </div>
+                    </div>
+                    <div class="keypoint fragment">
+                        <i class="fas fa-users"></i>
+                        <div class="keypoint-content">
+                            <strong>Îlots + Mentors</strong>
+                            <span>6-8 étudiants, chef d'îlot expert</span>
+                        </div>
+                    </div>
+                    <div class="keypoint fragment">
+                        <i class="fas fa-wifi"></i>
+                        <div class="keypoint-content">
+                            <strong>Réseau Dédié</strong>
+                            <span>1 AP par îlot, jamais le WiFi école</span>
+                        </div>
+                    </div>
+                    <div class="keypoint fragment">
+                        <i class="fas fa-box"></i>
+                        <div class="keypoint-content">
+                            <strong>Matériel Backup</strong>
+                            <span>ESP32/câbles de rechange obligatoires</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== POINTS CLÉS JOUR 2 ===== -->
+            <section data-background-color="#7c3aed">
+                <h2><i class="fas fa-key"></i> Points Clés - Jour 2</h2>
+                <div class="keypoints">
+                    <div class="keypoint fragment">
+                        <i class="fas fa-clock"></i>
+                        <div class="keypoint-content">
+                            <strong>20 min Théorie Max</strong>
+                            <span>Alterner théorie/pratique/review</span>
+                        </div>
+                    </div>
+                    <div class="keypoint fragment">
+                        <i class="fas fa-hands-helping"></i>
+                        <div class="keypoint-content">
+                            <strong>Support Pyramidal</strong>
+                            <span>Doc → Voisin → Chef → Formateur</span>
+                        </div>
+                    </div>
+                    <div class="keypoint fragment">
+                        <i class="fas fa-shield-alt"></i>
+                        <div class="keypoint-content">
+                            <strong>Plan B Prêt</strong>
+                            <span>Wokwi, hotspot, slides offline</span>
+                        </div>
+                    </div>
+                    <div class="keypoint fragment">
+                        <i class="fas fa-comment-dots"></i>
+                        <div class="keypoint-content">
+                            <strong>Feedback Continu</strong>
+                            <span>Positif → Constructif → Action</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== TAKEAWAYS ===== -->
+            <section data-background-color="#0f0c29">
+                <h2><i class="fas fa-lightbulb"></i> À Retenir</h2>
+                <div class="takeaways">
+                    <div class="takeaway fragment">
+                        <span class="takeaway-num">1</span>
+                        <div class="takeaway-content">
+                            <strong>Préparer l'infrastructure AVANT le cours</strong>
+                            <span>Réseau, matériel, code testé - pas d'improvisation</span>
+                        </div>
+                    </div>
+                    <div class="takeaway fragment">
+                        <span class="takeaway-num">2</span>
+                        <div class="takeaway-content">
+                            <strong>Déléguer avec les chefs d'îlot</strong>
+                            <span>Impossible de gérer 60 étudiants seul</span>
+                        </div>
+                    </div>
+                    <div class="takeaway fragment">
+                        <span class="takeaway-num">3</span>
+                        <div class="takeaway-content">
+                            <strong>Adapter le niveau en temps réel</strong>
+                            <span>Code squelette pour débutants, challenges pour avancés</span>
+                        </div>
+                    </div>
+                    <div class="takeaway fragment">
+                        <span class="takeaway-num">4</span>
+                        <div class="takeaway-content">
+                            <strong>Toujours avoir un Plan B</strong>
+                            <span>WiFi HS? Simulateur. Matériel absent? Wokwi.</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== CHECKLIST ===== -->
+            <section data-background-color="#0f0c29">
+                <h2><i class="fas fa-check-circle"></i> Checklist Avant Cours</h2>
+                <div class="checklist">
+                    <div class="check fragment"><i class="far fa-square"></i> Matériel testé</div>
+                    <div class="check fragment"><i class="far fa-square"></i> WiFi dédié configuré</div>
+                    <div class="check fragment"><i class="far fa-square"></i> Stack Docker up</div>
+                    <div class="check fragment"><i class="far fa-square"></i> Code exemples prêts</div>
+                    <div class="check fragment"><i class="far fa-square"></i> Drivers pré-installés</div>
+                    <div class="check fragment"><i class="far fa-square"></i> Ressources offline</div>
+                    <div class="check fragment"><i class="far fa-square"></i> ESP32 de rechange</div>
+                    <div class="check fragment"><i class="far fa-square"></i> Plan B en tête</div>
+                </div>
+            </section>
+
+            <!-- ===== FIN ===== -->
+            <section data-background-color="#0f0c29">
+                <div class="final-slide">
+                    <p class="quote">"Le meilleur formateur crée les conditions pour que chacun apprenne."</p>
+                    <h2>Questions?</h2>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/notes/notes.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/markdown/markdown.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/highlight.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/zoom/zoom.js"></script>
+
+    <script>
+        Reveal.initialize({
+            hash: true,
+            slideNumber: 'c/t',
+            transition: 'slide',
+            center: true,
+            plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealZoom ]
+        });
+    </script>
+</body>
+</html>
